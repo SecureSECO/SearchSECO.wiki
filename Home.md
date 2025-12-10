@@ -21,10 +21,6 @@ SearchSECO provides an integrated pipeline for analyzing open-source software ec
 
 ✔️ License checking: Detect license mismatches, missing licenses, incompatible combinations, or possible license violations.
 
-✔️ Conflict analysis: Identify conflicting changes, dependency version mismatches, or code inconsistencies within or across repositories.
-
-✔️ Violation detection: Spot policy violations, coding standard violations, or repository guideline violations based on configurable rules.
-
 Together, these capabilities make SearchSECO a powerful platform for software research, quality assurance, and compliance monitoring.
 
 ### 🌐 Why SearchSECO?
