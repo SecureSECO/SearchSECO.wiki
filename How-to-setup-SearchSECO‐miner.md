@@ -12,8 +12,8 @@ Follow the official reference here:
 
 Clone the repository
 
-git clone https://github.com/SecureSECODAO/searchSECO-miner.git
-cd searchSECO-miner/src/config
+`git clone https://github.com/SecureSECODAO/searchSECO-miner.git`
+`cd searchSECO-miner/src/config`
 
 
 ## ⚙️ 3. Configure the Miner
