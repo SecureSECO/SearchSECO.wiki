@@ -22,7 +22,7 @@ Clone the repository
 
 Navigate to the config directory:
 
-cd searchSECO-miner/src/config
+`cd searchSECO-miner/src/config`
 
 
 Edit the following files.
@@ -32,9 +32,11 @@ Edit the following files.
 
 Example (replace with your values):
 
-MINER_NAME=<your_miner_name>
-GITHUB_TOKEN=<your_personal_github_token>
-PERSONAL_WALLET_ADDRESS=<your_wallet_address>
+`MINER_NAME=<your_miner_name>`
+
+`GITHUB_TOKEN=<your_personal_github_token>`
+
+`PERSONAL_WALLET_ADDRESS=<your_wallet_address>`
 
 
 ### 3.2 Update config.ts
